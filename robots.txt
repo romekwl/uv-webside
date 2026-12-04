@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uv-print.eu/sitemap.xml
